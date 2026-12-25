@@ -1,7 +1,7 @@
 name: relaysms
 description: Dart and Flutter client for the RelaySMS API. Send OTP and transactional SMS through your own paired Android phone.
 version: 0.1.0
-repository: https://github.com/relaysms/relaysms-dart
+repository: https://github.com/letswebtech/relaysms-flutter-package
 homepage: https://relaysms.in
 documentation: https://relaysms.in/docs
 
